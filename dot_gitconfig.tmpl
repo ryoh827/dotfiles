@@ -44,6 +44,10 @@
   nb  = !git sh -c "$(date +%Y%m%d_%H%M%S)"
   bran= !git sh -c ryoh827-$(date +%Y%m%d)-$(LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 6); }
 
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+
 [ghq]
 	root = ~/go/src
 	root = ~/ghq
