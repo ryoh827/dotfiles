@@ -112,7 +112,6 @@
 ## Git Commit Rules
 - Write commit messages in English
 - Use prefixes like feat:, fix:, docs:, refactor:
-- Require signed commits
 - Default to a single summary line; do not itemize every change in the body
 - Only add a body when there's a non-obvious reason/background the summary alone can't convey
 - Example: "feat: add user authentication"
