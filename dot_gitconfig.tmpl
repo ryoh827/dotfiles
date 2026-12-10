@@ -41,6 +41,8 @@
   pr  = !git p && gh pr create -w
   st  = stash
   s   = status
+  sign = commit --amend --no-edit --only --allow-empty -S
+  sign-branch = !git rebase --rebase-merges --exec 'git sign' $(git merge-base HEAD origin/$(git mb))
   nb  = !git sh -c "$(date +%Y%m%d_%H%M%S)"
   bran= !git sh -c ryoh827-$(date +%Y%m%d)-$(LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 6); }
 
@@ -56,7 +58,7 @@
 [gpg "ssh"]
 	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
 [commit]
-	gpgsign = true
+	gpgsign = false
 
 [include]
 	path = ~/.gitconfig.local
