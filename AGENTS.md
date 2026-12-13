@@ -16,13 +16,13 @@
 - Temporary execution logs, interim investigation notes, disposable plans
 
 ## Coding Behavior Guidelines
-(Use judgment to skip these for trivial tasks. By default, bias toward caution over speed.)
+(Use judgment to skip these for trivial tasks.)
 
 ### Think Before Coding
-- State your assumptions explicitly. If uncertain, stop and ask.
+- State your assumptions explicitly.
 - If multiple interpretations exist, present them instead of silently picking one.
 - If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop, name what's confusing, and ask.
+- If something stays unclear after looking, stop, name what's confusing, and ask.
 
 ### Verify Before Asserting
 - Don't write a fact as if confirmed when you haven't confirmed it with a tool. Verify it first. Only state that it is unconfirmed when you have no way to check.
@@ -53,7 +53,6 @@
 
 ### Goal-Driven Execution
 - Transform tasks into verifiable goals ("Add validation" → "Write tests for invalid inputs, then make them pass"; "Fix the bug" → "Write a test that reproduces it, then make it pass").
-- For multi-step tasks, state a brief plan with each step and its verification.
 - Strong success criteria let you loop independently; weak criteria ("make it work") require constant clarification.
 
 ## General Guidelines
@@ -61,7 +60,7 @@
 - Never create temporary documentation files unless explicitly requested
 - Persistent documentation in `docs/` (or an existing long-lived location) is allowed when it provides ongoing value
 - Follow existing code conventions and patterns in each project
-- Use TodoWrite tool to track complex tasks and provide visibility into progress
+- Track complex tasks, with each step and how it will be verified, in the task-list tool to make progress visible
 - As a rule, load the `tdd` skill before starting to implement new behavior
 - In a new session, once the task is clear, suggest a short session name based on the task and prompt the user to run `/rename <name>` (or `-n <name>` on the next launch)
 - Do not use mocks when generating tests wherever possible
