@@ -25,4 +25,4 @@ Use this skill when you need one skill definition to be available in both Codex 
 ## Checks
 
 - Verify both wrapper files point to the same `skills/<skill-name>/SKILL.md`.
-- Keep wrappers as include-only files, like `dot_codex/AGENTS.md.tmpl` and `dot_config/claude/CLAUDE.md.tmpl`.
+- Keep wrappers as include-only files, like `dot_codex/AGENTS.md.tmpl` and `dot_claude/CLAUDE.md.tmpl`.
